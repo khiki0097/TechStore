@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Benchmark (consola, Debug)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/TechStore.Benchmark/bin/Debug/net8.0/TechStore.Benchmark.dll",
+      "cwd": "${workspaceFolder}/src/TechStore.Benchmark",
+      "console": "integratedTerminal"
+    }
+  ]
+}
